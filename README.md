@@ -142,3 +142,7 @@ Shared features (proposals, checklist status, votes) only work on the published 
 
 - **Internal links:** all 552 link targets resolve, and all 2,196 "On this page" entries (processes, policies, templates, jurisdictions, charter and governance) pass at 1440×900 and 1024×800.
 - **External source links:** of 384, 374 load, 1 broken link was fixed (an eCFR short URL replaced with its full path), and 9 couldn't be checked because the site blocked automated requests or timed out.
+
+## License
+
+Free to use for noncommercial purposes under the [PolyForm Noncommercial License 1.0.0](LICENSE). Parts made by others keep their own licenses.
